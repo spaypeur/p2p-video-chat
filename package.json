@@ -1,0 +1,26 @@
+{
+  "name": "p2p-video-chat",
+  "version": "1.0.0",
+  "description": "A high-fidelity, peer-to-peer video chat application built with WebRTC and PeerJS. This project fulfills the FreeCodeCamp Front-End Development Libraries requirements.",
+  "main": "script.js",
+  "scripts": {
+    "start": "vite --open",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://spaypeur:github.com/spaypeur/p2p-video-chat.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/spaypeur/p2p-video-chat/issues"
+  },
+  "homepage": "https://github.com/spaypeur/p2p-video-chat#readme",
+  "devDependencies": {
+    "vite": "^8.0.5"
+  }
+}
